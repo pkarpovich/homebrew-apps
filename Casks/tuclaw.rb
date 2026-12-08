@@ -1,6 +1,6 @@
 cask "tuclaw" do
-  version "0.3.0"
-  sha256 "400b2058b4dc09942ed5365d21550bccae51017de383082de328ff483b4d76d9"
+  version "0.4.0"
+  sha256 "6c6c32cc8eb2ef6f2301e560e30d2c2c66df517d0ca84caabbbc0abb65cb5dec"
 
   url "https://github.com/pkarpovich/tuclaw-desktop/releases/download/v#{version}/Tuclaw-arm64-#{version}.zip"
   name "Tuclaw"
