@@ -1,6 +1,6 @@
 cask "gidora" do
-  version "0.3.4"
-  sha256 "0ecbed0a7836161a268e5b24ac9bc06ec9660c320cdfffda136430c6ee78066b"
+  version "0.3.5"
+  sha256 "4410f20c05343182e5b9805b6e145914764fb637a922f6da252e5e4833e28f9f"
 
   url "https://github.com/pkarpovich/gidora/releases/download/v#{version}/Gidora-arm64.dmg"
   name "Gidora"
