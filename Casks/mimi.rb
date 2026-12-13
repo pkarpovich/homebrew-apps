@@ -1,6 +1,6 @@
 cask "mimi" do
-  version "0.2.2"
-  sha256 "d326f94660d04d7adee1fb8d59eead92520e9521c722825fc8fabd770e69ce78"
+  version "0.3.0"
+  sha256 "0ad21aeb2ce40286f9284ab7b1ee8ac4440725d835b58266259d41b464cbacef"
 
   url "https://github.com/pkarpovich/mimi/releases/download/v#{version}/Mimi-arm64-#{version}.zip"
   name "mimi"
