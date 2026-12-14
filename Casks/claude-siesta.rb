@@ -1,6 +1,6 @@
 cask "claude-siesta" do
-  version "0.2.0"
-  sha256 "033b9459ddc7714bb60635af49605317bae7a6b2a8f530f35f5e64fd6ea58c73"
+  version "0.2.1"
+  sha256 "f5bd32714abfc1c31f39e45c17aabefc84feee9b5faacf0c5a16723c290ac48d"
 
   url "https://github.com/pkarpovich/claude-siesta/releases/download/v#{version}/claude-siesta-arm64-#{version}.zip"
   name "claude-siesta"
