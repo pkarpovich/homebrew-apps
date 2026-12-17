@@ -1,14 +1,14 @@
 class Nhop < Formula
   desc "Rule-based local proxy router for macOS"
   homepage "https://github.com/pkarpovich/nhop"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   depends_on arch: :arm64
   depends_on :macos
 
-  url "https://github.com/pkarpovich/nhop/releases/download/v0.2.0/nhop-aarch64-apple-darwin.tar.gz"
-  sha256 "a8f0b70ff0b5036a975f89d673b4e33276939891c83b332a6faf679eb9fc90c6"
+  url "https://github.com/pkarpovich/nhop/releases/download/v0.2.1/nhop-aarch64-apple-darwin.tar.gz"
+  sha256 "d69fb491b45178d6c16f366e4cc25dda516c8c3f19d2103064ed7ebf76c58942"
 
   def install
     bin.install "nhop"
