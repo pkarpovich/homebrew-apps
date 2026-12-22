@@ -1,6 +1,6 @@
 cask "eventkit-bridge" do
-  version "0.10.0"
-  sha256 "387c5f1ea94b69b583f88a4e798b274a2eef961ce07af4c1682039a59d00765f"
+  version "0.10.1"
+  sha256 "0e19b5f747b3c18d06ee4160561e32f13b7a8bda48b0ca685db6adcdfe3abc59"
 
   url "https://github.com/pkarpovich/eventkit-bridge/releases/download/v#{version}/EventKitBridge-arm64-#{version}.zip"
   name "EventKitBridge"
